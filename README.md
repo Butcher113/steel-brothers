@@ -26,7 +26,7 @@ Want it on your desktop? Click **Put the game on your desktop** on the menu. If 
 | Left click | Fire |
 | Right click or Shift | Sight |
 | 1 | Armor-piercing shell |
-| 2 | APHE shell (less penetration, bursts inside: load it for sides and rears) |
+| 2 | APHE shell (less penetration, bursts inside: load it for sides, rears and weak spots) |
 | 3 | Tungsten shell (more penetration, less damage) |
 | 4 | Smoke |
 | Hold F, then let go | Artillery (light tanks only) |
