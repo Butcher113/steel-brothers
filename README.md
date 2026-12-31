@@ -26,7 +26,7 @@ Want it on your desktop? Click **Put the game on your desktop** on the menu. If 
 | Left click | Fire |
 | Right click or Shift | Sight |
 | 1 | Armor-piercing shell |
-| 2 | High-explosive shell (explodes) |
+| 2 | APHE shell (less penetration, bursts inside: load it for sides and rears) |
 | 3 | Tungsten shell (more penetration, less damage) |
 | 4 | Smoke |
 | Hold F, then let go | Artillery (light tanks only) |
@@ -39,7 +39,7 @@ Controllers work too. The buttons are listed on the menu.
 
 ## Which tank?
 
-- **Heavy:** Thick front, big gun, slow. Hold ground.
-- **Medium:** Fast enough to flank. Aim for a heavy's weak spots or sides.
-- **Light:** Very fast and fragile. Get behind people and call artillery.
+- **Heavy:** Thick front, big gun, slow. Hold ground and hide your weak spots.
+- **Medium:** Fast enough to flank. Aim for a heavy's weak spots or sides, and hide your own weak spots.
+- **Light:** Very fast and fragile. Get behind people, load APHE and call artillery.
 - **Tank destroyer:** Long-range sniper. Don't let anyone get beside you.
