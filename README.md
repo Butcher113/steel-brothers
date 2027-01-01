@@ -4,7 +4,7 @@ WW2 tank battles for up to 8 players.
 
 **Play here: https://butcher113.github.io/steel-brothers/**
 
-Use Chrome or Edge on a computer. It always opens the newest version.
+Use Chrome or Edge on a computer, or play on a phone. It always opens the newest version.
 
 ## Get in a match
 
@@ -36,6 +36,16 @@ Want it on your desktop? Click **Put the game on your desktop** on the menu. If 
 | Esc | Change tank |
 
 Controllers work too. The buttons are listed on the menu.
+
+## Play on a phone
+
+1. Open the same address in Chrome on Android or Safari on iPhone, and turn the phone sideways.
+2. Drive with your left thumb, and drag on the right to aim.
+3. Use the buttons for Fire, Sight, the three shells, the smoke screen, artillery (light tanks), Mark, Talk, Scores and Menu.
+
+Touch controls come up by themselves and go away when you use a mouse, keyboard or controller. Near an enemy, touch aiming slows down a little to help you.
+
+Let a computer host the room if you can. If your phone locks while you're playing, you rejoin by yourself when you unlock it.
 
 ## If the game lags
 
