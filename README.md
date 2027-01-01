@@ -37,6 +37,11 @@ Want it on your desktop? Click **Put the game on your desktop** on the menu. If 
 
 Controllers work too. The buttons are listed on the menu.
 
+## If the game lags
+
+- The top left corner shows your ping, lost updates and frame rate. The room screen shows each player's connection to the host.
+- **Graphics** on the menu can be Automatic, High or Low. Automatic is the default and draws less when the frame rate is low.
+
 ## Which tank?
 
 - **Heavy:** Thick front, big gun, slow. Hold ground and hide your weak spots.
