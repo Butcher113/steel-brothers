@@ -25,10 +25,10 @@ Want it on your desktop? Click **Put the game on your desktop** on the menu. If 
 | Mouse | Aim |
 | Left click | Fire |
 | Right click or Shift | Sight |
-| 1 | Armor-piercing shell |
-| 2 | APHE shell (less penetration, bursts inside: load it for sides, rears and weak spots) |
-| 3 | Tungsten shell (more penetration, less damage) |
-| 4 | Smoke |
+| 1 | APHE shell, the standard one (unlimited, bursts inside: aim for sides, rears and weak spots) |
+| 2 | Armor-piercing shell (more penetration, 3 per life, unlimited for tank destroyers) |
+| 3 | Smoke shell (no damage, blinds whoever is where it lands, 3 per life) |
+| 4 | Smoke screen in front of your own tank |
 | Hold F, then let go | Artillery (light tanks only) |
 | E | Mark a spot or enemy |
 | T | Quick messages to your team |
@@ -41,5 +41,5 @@ Controllers work too. The buttons are listed on the menu.
 
 - **Heavy:** Thick front, big gun, slow. Hold ground and hide your weak spots.
 - **Medium:** Fast enough to flank. Aim for a heavy's weak spots or sides, and hide your own weak spots.
-- **Light:** Very fast and fragile. Get behind people, load APHE and call artillery.
-- **Tank destroyer:** Long-range sniper. Don't let anyone get beside you.
+- **Light:** Very fast and fragile. Get behind people and call artillery.
+- **Tank destroyer:** Long-range sniper that never runs out of armor-piercing shells. Don't let anyone get beside you.
